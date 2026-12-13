@@ -92,8 +92,8 @@ Pakai vektor yang sama: `a = [1, 2, 3]` dan `b = [4, 5, 6]`
 | Tempat | Bentuknya |
 |--------|-----------|
 | **Neuron / neural network** | $z = \mathbf{w} \cdot \mathbf{x} + b$ (input dikali bobot lalu dijumlah). Lihat [konsep_dasar_ml.md](konsep_dasar_ml.md) bagian "Cara Kerja Satu Neuron" |
-| **Linear & Logistic Regression** | $z = \mathbf{w} \cdot \mathbf{x} + b$, lalu (untuk logistic) masuk ke sigmoid. Lihat [logistic_regression.md](../05_logistic_regression/logistic_regression.md) |
-| **SVM** | Hyperplane: $\mathbf{w} \cdot \mathbf{x} + b = 0$. Kernel pada dasarnya adalah "dot product di dimensi yang lebih tinggi". Lihat [svm.md](../04_svm/svm.md) |
+| **Linear & Logistic Regression** | $z = \mathbf{w} \cdot \mathbf{x} + b$, lalu (untuk logistic) masuk ke sigmoid. Lihat [logistic_regression.md](../01_algoritma_klasifikasi/01_logistic_regression/logistic_regression.md) |
+| **SVM** | Hyperplane: $\mathbf{w} \cdot \mathbf{x} + b = 0$. Kernel pada dasarnya adalah "dot product di dimensi yang lebih tinggi". Lihat [svm.md](../01_algoritma_klasifikasi/02_svm/svm.md) |
 | **Word2Vec / TF-IDF** | Cosine similarity untuk mengukur kemiripan kata/dokumen |
 | **Transformer (attention)** | Dot product antara Query dan Key untuk menentukan kata mana yang diperhatikan |
 

@@ -172,7 +172,7 @@ z = 0.6
 0.65 → 65% lulus → prediksi: LULUS
 ```
 
-Alur ini **persis** cara kerja [Logistic Regression](../05_logistic_regression/logistic_regression.md) dan juga cara kerja satu neuron di neural network (kalau aktivasinya sigmoid).
+Alur ini **persis** cara kerja [Logistic Regression](../01_algoritma_klasifikasi/01_logistic_regression/logistic_regression.md) dan juga cara kerja satu neuron di neural network (kalau aktivasinya sigmoid).
 
 ## Contoh di Python
 

@@ -97,7 +97,7 @@ Untuk lebih dari 2 kelas (misalnya huruf A–Z), ada dua pendekatan:
 
 ## Contoh Hitung Lengkap: Logistic Regression Belajar
 
-Pakai contoh "prediksi lulus" yang sama dengan [bobot_bias_sigmoid.md](../00_konsep_dasar/bobot_bias_sigmoid.md):
+Pakai contoh "prediksi lulus" yang sama dengan [bobot_bias_sigmoid.md](../../00_konsep_dasar/bobot_bias_sigmoid.md):
 
 - Data: jam belajar = 5, kehadiran = 0.8, **jawaban asli: LULUS (y = 1)**
 - Bobot awal: $w_1 = 0.6$, $w_2 = 2.0$, bias $b = -4$
@@ -191,7 +191,7 @@ Parameter `C` adalah **kebalikan** dari kekuatan regularisasi. C kecil berarti r
 | Batas keputusan | Linear | Linear atau non-linear (kernel) |
 | Fokus | Semua titik data | Hanya support vectors |
 
-Lihat juga: [SVM](../04_svm/svm.md)
+Lihat juga: [SVM](../02_svm/svm.md)
 
 ## Kaitan dengan Proyek BISINDO
 

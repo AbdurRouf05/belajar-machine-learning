@@ -1,7 +1,7 @@
-/* Bab 12 — TF-IDF & pencarian dokumen dengan cosine similarity */
+/* Bab 13 — TF-IDF & pencarian dokumen dengan cosine similarity */
 ML.chapter({
   id: 'tfidf',
-  num: 12,
+  num: 13,
   group: 'Teks & Kata',
   title: 'TF-IDF & Pencarian Dokumen',
   lead: 'Mengubah teks menjadi angka: kata yang <b>sering di dokumen ini</b> tapi <b>jarang di dokumen lain</b> mendapat bobot besar.',

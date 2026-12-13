@@ -584,7 +584,7 @@ Fungsi aktivasi juga ikut dihitung saat **gradient descent** (turunannya dipakai
 
 ## Hubungan dengan Kode Word2Vec Kita
 
-| Konsep ML | Di [word2vec_google_colab.ipynb](../02_word2vec/word2vec_google_colab.ipynb) |
+| Konsep ML | Di [word2vec_google_colab.ipynb](../02_teks_ke_angka/02_word2vec/word2vec_google_colab.ipynb) |
 |-----------|----------------------------------------------------------|
 | Data | `korpus_mentah` (22 kalimat) |
 | Feature Engineering | `bersihkan_dan_tokenisasi()` |

@@ -66,7 +66,7 @@
     const prev = chs[i - 1], next = chs[i + 1];
     main.append(h('div', { class: 'pager' },
       prev ? h('a', { class: 'btn', href: '#' + prev.id }, '← ' + prev.title) : h('span'),
-      next ? h('a', { class: 'btn primary', href: '#' + next.id, style: 'background:var(--accent);color:#fff;border-color:var(--accent)' }, next.title + ' →') : h('span')));
+      next ? h('a', { class: 'btn primary', href: '#' + next.id }, next.title + ' →') : h('span')));
     sidebar.classList.remove('open');
     window.scrollTo(0, 0);
     document.title = c.title + ' — Belajar ML dari Nol';

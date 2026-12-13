@@ -26,7 +26,7 @@ Sebelum adanya Word Embedding, teks direpresentasikan menggunakan:
 - Kata dengan konteks atau makna serupa akan memiliki posisi koordinat yang berdekatan.
 - Menghitung kemiripan menggunakan **Cosine Similarity**:
   $$\text{Cosine Similarity}(\vec{u}, \vec{v}) = \frac{\vec{u} \cdot \vec{v}}{\|\vec{u}\| \|\vec{v}\|}$$
-  (penjelasan dot product dan cosine similarity: [dot_product.md](../00_konsep_dasar/dot_product.md))
+  (penjelasan dot product dan cosine similarity: [dot_product.md](../../00_konsep_dasar/dot_product.md))
 
 ```
   Ruang vektor kata (disederhanakan jadi 2 dimensi, seperti grafik PCA di notebook)

@@ -105,7 +105,7 @@ Mengatur seberapa jauh pengaruh tiap titik data. Gamma yang terlalu besar membua
 
 ### 1. Menentukan Kelas: Lihat Tanda + atau −
 
-Hyperplane SVM juga memakai rumus $w \cdot x + b$ (lihat [dot_product.md](../00_konsep_dasar/dot_product.md)). Bedanya dengan Logistic Regression, SVM **tidak** memakai sigmoid. SVM cukup melihat **tandanya**:
+Hyperplane SVM juga memakai rumus $w \cdot x + b$ (lihat [dot_product.md](../../00_konsep_dasar/dot_product.md)). Bedanya dengan Logistic Regression, SVM **tidak** memakai sigmoid. SVM cukup melihat **tandanya**:
 
 $$\text{kelas} = \begin{cases} ● & \text{jika } w \cdot x + b > 0 \\ ○ & \text{jika } w \cdot x + b < 0 \end{cases}$$
 
@@ -210,4 +210,4 @@ SVM cocok jadi **baseline** untuk klasifikasi gestur. Misalnya, ekstrak koordina
                                                                 └─────────────┘
 ```
 
-Lihat juga: [Logistic Regression](../05_logistic_regression/logistic_regression.md) untuk perbandingan.
+Lihat juga: [Logistic Regression](../01_logistic_regression/logistic_regression.md) untuk perbandingan.

@@ -1,7 +1,7 @@
-/* Bab 14 — Rangkuman: contekan rumus, pilih algoritma, pipeline BISINDO, kuis campuran */
+/* Bab 15 — Rangkuman: contekan rumus, pilih algoritma, pipeline BISINDO, kuis campuran */
 ML.chapter({
   id: 'rangkuman',
-  num: 14,
+  num: 15,
   group: 'Penutup',
   title: 'Rangkuman & Contekan Rumus',
   lead: 'Semua rumus penting di satu halaman, panduan memilih algoritma, dan kuis campuran untuk menguji diri.',
@@ -19,6 +19,7 @@ ML.chapter({
         <li><b>Logistic Regression</b>: garis lurus + sigmoid, hasilnya peluang.</li>
         <li><b>SVM</b>: garis dengan jalan paling lebar, bisa melengkung lewat kernel.</li>
         <li><b>Naive Bayes</b>: menghitung peluang dari frekuensi kata.</li>
+        <li><b>Decision Tree</b>: memecah data dengan serangkaian pertanyaan ya/tidak (if–else).</li>
         <li><b>TF-IDF</b>: kata yang sering di sini tapi langka di tempat lain itu penting.</li>
         <li><b>Word2Vec</b>: kata yang tetangganya mirip, vektornya juga mirip.</li>
       </ul>`));
@@ -44,6 +45,7 @@ ML.chapter({
       ['Kernel RBF', 'svm', `K = e<sup>−γ · jarak²</sup>`, 'γ=0.5, jarak²=2 → 0.37'],
       ['Naive Bayes', 'naive-bayes', `P(kelas | kata) ∝ P(kelas) × Π P(kata | kelas)`, 'prior × likelihood'],
       ['Laplace smoothing', 'naive-bayes', `P(kata | kelas) = ${frac('jumlah + 1', 'total kata kelas + |V|')}`, 'kata baru tidak membuat peluang = 0'],
+      ['Gini Impurity', 'decision-tree', `Gini = 1 − Σ ${v('p')}<sub>k</sub>²`, '4 kelas 0, 4 kelas 1 → 0.5'],
       ['IDF (scikit-learn)', 'tfidf', `IDF = ln ${frac('1 + n', '1 + df')} + 1`, 'n=3, df=1 → 1.693'],
       ['Analogi Word2Vec', 'word2vec', `raja − pria + wanita ≈ ratu`, '[0.9,0.9] − [0.9,0.1] + [0.1,0.1] = [0.1,0.9]'],
     ];

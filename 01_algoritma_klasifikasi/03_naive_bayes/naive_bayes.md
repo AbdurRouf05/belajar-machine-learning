@@ -213,7 +213,7 @@ print(model.classes_)                   # ['bukan spam' 'spam']
 print(model.predict_proba(pesan_baru))  # [[0.363 0.637]]  → 64% spam
 ```
 
-> Bisa juga memakai `TfidfVectorizer` (dari materi [TF-IDF](../01_tfidf/)) sebagai pengganti `CountVectorizer`.
+> Bisa juga memakai `TfidfVectorizer` (dari materi [TF-IDF](../../02_teks_ke_angka/01_tfidf/)) sebagai pengganti `CountVectorizer`.
 
 ---
 
@@ -229,7 +229,7 @@ print(model.predict_proba(pesan_baru))  # [[0.363 0.637]]  → 64% spam
 
 ## Naive Bayes dalam Alur ML
 
-Bandingkan dengan alur di [konsep_dasar_ml.md](../00_konsep_dasar/konsep_dasar_ml.md):
+Bandingkan dengan alur di [konsep_dasar_ml.md](../../00_konsep_dasar/konsep_dasar_ml.md):
 
 | Tahap ML | Di Naive Bayes |
 |----------|----------------|

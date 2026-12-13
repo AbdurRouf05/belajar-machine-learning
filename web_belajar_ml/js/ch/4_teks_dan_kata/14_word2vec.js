@@ -1,7 +1,7 @@
-/* Bab 13 — Word2Vec: kata jadi vektor (embedding) */
+/* Bab 14 — Word2Vec: kata jadi vektor (embedding) */
 ML.chapter({
   id: 'word2vec',
-  num: 13,
+  num: 14,
   group: 'Teks & Kata',
   title: 'Word2Vec: Kata Jadi Vektor',
   lead: 'Setiap kata diberi <b>koordinat</b>. Kata yang maknanya mirip letaknya berdekatan, bahkan bisa dihitung: <b>raja − pria + wanita ≈ ratu</b>.',

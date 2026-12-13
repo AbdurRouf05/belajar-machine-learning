@@ -172,7 +172,7 @@ Cara hitung skor Dok 2 (vektor TF-IDF sudah panjangnya 1, jadi cosine = dot prod
         = 0.43     ← hanya kata "kucing" yang sama-sama ada
 ```
 
-(Penjelasan cara kerja cosine similarity: [dot_product.md](../00_konsep_dasar/dot_product.md))
+(Penjelasan cara kerja cosine similarity: [dot_product.md](../../00_konsep_dasar/dot_product.md))
 
 ---
 
